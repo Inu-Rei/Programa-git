@@ -1,0 +1,125 @@
+<!--
+Archivo: evidencia_versionamiento.html
+Instrucciones:
+- Guarda este archivo como `evidencia_versionamiento.html` en una carpeta.
+- Coloca el logo del SENA en la misma carpeta con el nombre `sena-logo.png` O modifica el atributo src del <img> para usar la URL de tu logo.
+- Abre el archivo en el navegador (doble clic) y graba tu video mostrando la pantalla.
+- Cambia el texto o colores si quieres.
+-->
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GA7-220501096-AA1-EV04 - Evidencia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #ff6a88; /* rosa */
+      --bg2: #5f00ff; /* morado */
+      --accent: #ffd166; /* amarillo */
+      --text: #0f172a; /* casi negro */
+      --glass: rgba(255,255,255,0.12);
+    }
+    *{box-sizing: border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',system-ui,Arial; color:var(--text)}
+    body{
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(255,255,255,0.06), transparent),
+                  linear-gradient(135deg,var(--bg1), var(--bg2));
+      display:flex;align-items:center;justify-content:center;padding:24px;
+    }
+
+    .card{
+      width:100%;max-width:1100px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+      border-radius:20px; padding:28px; box-shadow: 0 8px 30px rgba(2,6,23,0.45);
+      display:grid;grid-template-columns: 1fr 420px;gap:20px;align-items:center;
+      backdrop-filter: blur(6px);
+    }
+
+    .left{padding:12px}
+    .right{display:flex;align-items:center;justify-content:center}
+
+    .evidence-number{
+      font-weight:900;font-size:46px;letter-spacing:1px;color:var(--accent);
+      margin:0 0 6px 0;text-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    }
+    .evidence-title{
+      font-size:22px;font-weight:700;margin:0 0 18px;color:white;
+    }
+    .subtitle{font-size:14px;opacity:0.95;margin:0 0 18px}
+
+    .badge{display:inline-block;padding:10px 14px;border-radius:12px;background:var(--glass);font-weight:600;font-size:13px}
+
+    .actions{display:flex;gap:12px;margin-top:12px}
+    .btn{
+      padding:12px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+    }
+    .btn-primary{background:var(--accent);color:var(--text)}
+    .btn-outline{background:transparent;color:white;border:1px solid rgba(255,255,255,0.12)}
+
+    .logo-wrap{position:absolute;left:32px;top:24px}
+    .logo{height:56px}
+
+    /* right panel mockup */
+    .mock{
+      width:100%;max-width:380px;height:320px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 10px 40px rgba(8,8,20,0.45);
+      color:white;padding:20px;text-align:center
+    }
+    .mock h3{margin:0 0 8px 0;font-size:20px}
+    .mock p{margin:0 0 12px;font-size:13px;opacity:0.95}
+
+    /* responsive */
+    @media (max-width:900px){
+      .card{grid-template-columns:1fr;}
+      .logo-wrap{left:18px}
+    }
+
+    /* subtle entrance */
+    .card{transform:translateY(6px);animation:floatIn 700ms ease-out both}
+    @keyframes floatIn{from{opacity:0;transform:translateY(22px) scale(0.995)} to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <!-- Si no tienes el logo: coloca un archivo llamado sena-logo.png en la carpeta o cambia el src por la URL del logo -->
+  <div class="logo-wrap">
+    <img class="logo" src="sena-logo.png" alt="Logo SENA" onerror="this.style.display='none'" />
+  </div>
+
+  <main class="card" role="main">
+    <section class="left">
+      <div class="badge">EVIDENCIA</div>
+      <h1 class="evidence-number">GA7-220501096-AA1-EV04</h1>
+      <h2 class="evidence-title">Instalación y configuración de herramienta de versionamiento (Local / Web)</h2>
+      <p class="subtitle">Documento demostrativo que incluye instalación de Git en entorno local, configuración y subida de repositorio a plataforma remota (GitHub / GitLab).</p>
+
+      <div class="actions">
+        <button class="btn btn-primary" onclick="location.href='#'">Descargar plantilla PDF</button>
+        <button class="btn btn-outline" onclick="alert('Usa la opción de grabar pantalla para tu video. Abre el archivo en el navegador y graba')">Cómo grabar</button>
+      </div>
+
+      <p style="margin-top:18px;font-size:13px;color:white;opacity:0.9">Realizado por: <strong>Ronald Fabián Ramos Sierra</strong></p>
+    </section>
+
+    <aside class="right">
+      <div class="mock">
+        <h3>Presentación visual</h3>
+        <p>Fondo llamativo, texto contrastante y el logo del SENA para tu video de entrega.</p>
+        <div style="margin-top:10px;background:rgba(255,255,255,0.06);padding:8px;border-radius:8px;font-weight:700">Abre en pantalla completa para grabar</div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Pequeñas notas técnicas -->
+  <!-- Recomendaciones:
+     - Para incluir el logo, baja el logo del SENA y nómbralo sena-logo.png.
+     - Si quieres cambiar colores, edita las variables CSS en :root.
+     - Para producir el video: abre este archivo en el navegador, presiona F11 para pantalla completa y usa tu grabador (OBS, Xbox Game Bar, Loom, etc.).
+  -->
+</body>
+</html>
